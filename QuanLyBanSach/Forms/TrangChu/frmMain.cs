@@ -6,17 +6,15 @@ using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
-using System.Data.SqlClient;
+
 using System.Globalization;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-<<<<<<< HEAD
+
 using System.Data.SqlClient;
 using QuanLyBanSach.Forms.BanHang;
-=======
->>>>>>> origin/ban-giao-quan-ly-sach
 
 namespace QuanLyBanSach.GUI.TrangChu
 {
@@ -32,9 +30,6 @@ namespace QuanLyBanSach.GUI.TrangChu
             mnuThongKe.Click += mnuThongKe_Click;
             mnuThoat.Click += mnuThoat_Click;
             
-            mnuHoaDon.Click += mnuHoaDon_Click;
-            mnuBaoCao.Click += mnuBaoCao_Click;   
-
             this.KeyPreview = true;
         }
 
@@ -325,6 +320,18 @@ namespace QuanLyBanSach.GUI.TrangChu
         private void mnuKhachHang_Click(object sender, EventArgs e)
         {
             frmKhachHang frm = new frmKhachHang();
+            frm.ShowDialog();
+        }
+
+        private void báoCáoToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            frmBaoCao frm = new frmBaoCao();
+            frm.ShowDialog();
+        }
+
+        private void hóaĐơnToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            frmHoaDon frm = new frmHoaDon();
             frm.ShowDialog();
         }
     }
