@@ -11,6 +11,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using System.Data.SqlClient;
+using QuanLyBanSach.Forms.BanHang;
 
 namespace QuanLyBanSach.GUI.TrangChu
 {
@@ -25,6 +26,9 @@ namespace QuanLyBanSach.GUI.TrangChu
             mnuTacGia.Click += mnuTacGia_Click;
             mnuThongKe.Click += mnuThongKe_Click;
             mnuThoat.Click += mnuThoat_Click;
+            
+            mnuHoaDon.Click += mnuHoaDon_Click;
+            mnuBaoCao.Click += mnuBaoCao_Click;   
 
             this.KeyPreview = true;
         }
@@ -271,6 +275,24 @@ namespace QuanLyBanSach.GUI.TrangChu
                 f.ShowDialog(this);
             }
         }
+        
+        private void mnuHoaDon_Click(object sender, EventArgs e)
+        {
+            using (frmHoaDon f = new frmHoaDon())
+            {
+                f.ShowDialog(this);
+            }
+            TaiDuLieu(); 
+        }
+
+        private void mnuBaoCao_Click(object sender, EventArgs e)
+        {
+            using (frmBaoCao f = new frmBaoCao())
+            {
+                f.ShowDialog(this);
+            }
+        }
+
         private void mnuThoat_Click(object sender, EventArgs e)
         {
             DialogResult ketQua = MessageBox.Show(
